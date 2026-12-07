@@ -158,7 +158,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     skills: ["SEO", "SASS", "HTML5", "CSS3"]
   },
   {
-    year: "2013 - 2020",
+    year: "2013 - 2024",
     title: "Founder & Owner",
     company: "Naturally Dance",
     description: "Founded and scaled a successful dance school from the ground up, overseeing all operational aspects including curriculum development, class scheduling and instructor management. This experience cultivated exceptional project management, client communication and problem-solving skills under pressure.",
